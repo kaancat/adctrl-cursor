@@ -1,0 +1,21 @@
+{
+  "name": "adctrl",
+  "displayName": "AdCtrl",
+  "version": "1.0.0",
+  "description": "Review Google Ads and Meta Ads in Cursor. Compare spend and conversions, investigate search terms, and check tracking on the accounts you select.",
+  "author": {
+    "name": "mondaybrew ApS",
+    "email": "hello@adctrl.ai"
+  },
+  "homepage": "https://adctrl.ai/",
+  "repository": "https://github.com/kaancat/adctrl-cursor",
+  "logo": "https://adctrl.ai/media/adctrl-logo-1024.png",
+  "keywords": [
+    "google-ads",
+    "meta-ads",
+    "ga4",
+    "ppc",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}
